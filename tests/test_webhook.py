@@ -366,10 +366,11 @@ def test_leads_endpoint_requires_valid_api_key(test_env):
 
 def test_production_settings_fail_fast():
     with pytest.raises(ValueError):
-        Settings(app_env="production", verify_token="only-one-set")
+        Settings(_env_file=None, app_env="production", verify_token="only-one-set")
 
     with pytest.raises(ValueError):
         Settings(
+            _env_file=None,
             app_env="production",
             verify_token="v",
             meta_app_secret="s",

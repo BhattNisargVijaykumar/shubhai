@@ -95,13 +95,35 @@ def require_admin_api_key(
 def _extract_inbound_messages(payload: dict[str, Any]) -> list[dict[str, Any]]:
     """Extract inbound message envelopes from a Meta WhatsApp webhook payload.
 
-    Delivery/read status updates are intentionally ignored.
+    Delivery/read status updates are logged safely (especially failures) and skipped.
     """
     extracted: list[dict[str, Any]] = []
     for entry in payload.get("entry", []) or []:
         for change in entry.get("changes", []) or []:
             value = change.get("value") or {}
-            # Ignore delivery/read status callbacks cleanly.
+            # Log delivery/read status callbacks safely without triggering replies.
+            for status_event in value.get("statuses", []) or []:
+                status_name = status_event.get("status", "unknown")
+                recipient = mask_phone(status_event.get("recipient_id"))
+                if status_name == "failed":
+                    errors = status_event.get("errors") or []
+                    err_summary = "; ".join(
+                        f"code={e.get('code')} title={e.get('title')} "
+                        f"details={(e.get('error_data') or {}).get('details')}"
+                        for e in errors
+                    ) or "no error details"
+                    logger.error(
+                        "WhatsApp delivery FAILED to %s: %s",
+                        recipient,
+                        err_summary,
+                    )
+                else:
+                    logger.info(
+                        "WhatsApp delivery status for %s: %s",
+                        recipient,
+                        status_name,
+                    )
+
             if not value.get("messages"):
                 continue
 
