@@ -1,0 +1,50 @@
+{
+  "venue_name": "[PLACEHOLDER: Shree Royal Party Lawn & Banquet]",
+  "venue_type": "Marriage Hall, Party Lawn & Event Venue",
+  "city": "Ahmedabad, Gujarat",
+  "address": "[PLACEHOLDER: Plot 12, SG Highway Service Road, Near Vaishnodevi Circle, Ahmedabad, Gujarat 382481]",
+  "google_maps_link": "[PLACEHOLDER: https://maps.google.com/?q=PLACEHOLDER_COORDINATES]",
+  "office_hours": "[PLACEHOLDER: 10:00 AM to 8:00 PM (Daily)]",
+  "contact_note": "[PLACEHOLDER: Call/visit details will be shared by the venue manager upon request]",
+  "supported_languages": ["English", "Hindi", "Hinglish", "Gujarati"],
+  "capacity": {
+    "open_lawn_guests": "[PLACEHOLDER: Up to 1,200 floating / 700 seated]",
+    "ac_banquet_hall_guests": "[PLACEHOLDER: Up to 400 floating / 250 seated]",
+    "minimum_booking_guests": "[PLACEHOLDER: 150 guests]"
+  },
+  "events_hosted": [
+    "Weddings & Receptions",
+    "Engagement & Ring Ceremony",
+    "Sangeet & Garba Nights",
+    "Birthday & Anniversary Parties",
+    "Baby Shower (Godh Bharai / Seemant)",
+    "Corporate Events & Get-togethers"
+  ],
+  "starting_packages": {
+    "currency": "INR",
+    "note": "[PLACEHOLDER: All prices below are indicative starting rates; final quote depends on date, guest count, decor, and menu — confirm with owner only]",
+    "lawn_rental_only": "[PLACEHOLDER: Starting from ₹1,25,000 per day]",
+    "ac_banquet_hall_only": "[PLACEHOLDER: Starting from ₹65,000 per slot]",
+    "wedding_combo_lawn_and_hall": "[PLACEHOLDER: Starting from ₹1,75,000 per day]",
+    "decor_and_lighting": "[PLACEHOLDER: Custom packages available starting from ₹50,000]"
+  },
+  "parking": {
+    "available": true,
+    "details": "[PLACEHOLDER: Dedicated parking for ~150 cars and ~200 two-wheelers; valet service available on request]"
+  },
+  "catering_rules": {
+    "policy": "[PLACEHOLDER: Both in-house catering and approved outside caterers are allowed (small royalty fee may apply for outside caterers)]",
+    "food_preference": "[PLACEHOLDER: Pure vegetarian and Jain food options available]",
+    "alcohol_policy": "Strictly prohibited (in accordance with Gujarat state law)."
+  },
+  "rules_and_timings": {
+    "event_timing_slots": "[PLACEHOLDER: Morning slot (9 AM - 3 PM), Evening slot (6 PM - 11 PM), or Full Day]",
+    "music_dj_cutoff": "[PLACEHOLDER: 10:00 PM as per local sound regulations]",
+    "firecrackers": "[PLACEHOLDER: Not permitted inside the premises]"
+  },
+  "booking_policy": {
+    "confirmation": "Bookings are NOT confirmed via WhatsApp chat. Only the venue owner/manager can check live date availability, offer discounts, and confirm bookings.",
+    "site_visit": "[PLACEHOLDER: Site visits can be scheduled during office hours after confirming with our manager]",
+    "advance_deposit": "[PLACEHOLDER: Exact advance and cancellation terms are shared during final booking confirmation]"
+  }
+}
